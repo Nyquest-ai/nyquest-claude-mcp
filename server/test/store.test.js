@@ -106,9 +106,14 @@ test("retention thins a legacy index.json session entry by entry and removes the
     fs.mkdirSync(dir, { recursive: true });
     const entry = (base, created) => ({ id: "nyq:" + base, session, tool: "Bash", cls: "log", chars: 7, lines: 1, digestChars: 7, created, recalls: 0 });
     const stale = new Date(Date.now() - 30 * 86_400_000).toISOString();
+    // A minute old, not "now": purgeOld keeps anything not strictly older than its cutoff, and
+    // with a zero retention the cutoff is Date.now(). A fast Linux runner reaches that sweep
+    // within the same millisecond as this timestamp, so a "now" entry survived about half the
+    // runs there and the zero-retention assertion failed.
+    const fresh = new Date(Date.now() - 60_000).toISOString();
     fs.writeFileSync(path.join(dir, "eeeeee.txt"), "old one");
     fs.writeFileSync(path.join(dir, "ffffff.txt"), "new one");
-    fs.writeFileSync(path.join(dir, "index.json"), JSON.stringify([entry("eeeeee", stale), entry("ffffff", new Date().toISOString())]));
+    fs.writeFileSync(path.join(dir, "index.json"), JSON.stringify([entry("eeeeee", stale), entry("ffffff", fresh)]));
     assert.equal(lib.purgeOld(7), 1, "only the stale legacy entry goes");
     assert.equal(lib.listSession(session).length, 1, "the surviving legacy entry is still listed");
     assert.deepEqual(JSON.parse(fs.readFileSync(path.join(dir, "index.json"), "utf8")).map((e) => e.id), ["nyq:ffffff"],
