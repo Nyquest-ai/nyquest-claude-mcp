@@ -1,18 +1,29 @@
 <div align="center">
 
-<img src="assets/logo.png" alt="Nyquest" width="160" style="border-radius:24px;margin-bottom:1rem;" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/brand/nyquest-wordmark-dark.svg">
+  <img src="assets/brand/nyquest-wordmark-light.svg" alt="Nyquest" width="232" height="56">
+</picture>
 
-# nyquest<span>.ai</span> for Claude Code
+<br />
+<br />
 
-### Context Manager plugin: keep large tool results out of Claude's context
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/brand/eyebrow-dark.svg">
+  <img src="assets/brand/eyebrow-light.svg" alt="Claude Code plugin">
+</picture>
 
-[![Version](https://img.shields.io/badge/version-0.4.0-4fd1c5?style=flat-square&logoColor=0a0b0e)](.claude-plugin/plugin.json)
+# Context Manager for Claude Code
+
+### Keep large tool results out of Claude's context
+
+[![Version](https://img.shields.io/badge/version-0.4.0-2349ce?style=flat-square&labelColor=091935)](.claude-plugin/plugin.json)
 [![CI](https://github.com/Nyquest-ai/nyquest-claude-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/Nyquest-ai/nyquest-claude-mcp/actions/workflows/ci.yml)
-[![Claude Code](https://img.shields.io/badge/Claude%20Code-plugin-4fd1c5?style=flat-square&logoColor=0a0b0e)](https://code.claude.com/docs/en/plugins)
-[![MCP](https://img.shields.io/badge/MCP-server-4fd1c5?style=flat-square&logoColor=0a0b0e)](https://modelcontextprotocol.io)
-[![Measured](https://img.shields.io/badge/cost-%E2%88%9257%25%20on%20a%2013--turn%20session-4fd1c5?style=flat-square&logoColor=0a0b0e)](#what-it-does)
-[![License](https://img.shields.io/badge/License-MIT-c084fc?style=flat-square)](LICENSE)
-[![Site](https://img.shields.io/badge/nyquest.ai-live-4fd1c5?style=flat-square)](https://nyquest.ai)
+[![Claude Code](https://img.shields.io/badge/Claude%20Code-plugin-2349ce?style=flat-square&labelColor=091935)](https://code.claude.com/docs/en/plugins)
+[![MCP](https://img.shields.io/badge/MCP-server-2349ce?style=flat-square&labelColor=091935)](https://modelcontextprotocol.io)
+[![Measured](https://img.shields.io/badge/cost-%E2%88%9257%25%20on%20a%2013--turn%20session-2349ce?style=flat-square&labelColor=091935)](#what-it-does)
+[![License](https://img.shields.io/badge/License-MIT-2349ce?style=flat-square&labelColor=091935)](LICENSE)
+[![Site](https://img.shields.io/badge/nyquest.ai-live-2349ce?style=flat-square&labelColor=091935)](https://nyquest.ai)
 
 **Claude keeps working. The context stops growing.**
 
@@ -20,7 +31,7 @@
 
 <br />
 
-| 📉 −78% cache writes | 🧠 −52% final context | 💵 −57% cost | ✅ identical output | 🔒 local by default |
+| **−78%** cache writes | **−52%** final context | **−57%** cost | **Identical** output | **Local** by default |
 |:---:|:---:|:---:|:---:|:---:|
 
 </div>
