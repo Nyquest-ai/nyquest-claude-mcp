@@ -17,7 +17,7 @@
 
 ### Keep large tool results out of Claude's context
 
-[![Version](https://img.shields.io/badge/version-0.4.0-2349ce?style=flat-square&labelColor=091935)](.claude-plugin/plugin.json)
+[![Version](https://img.shields.io/badge/version-0.6.0-2349ce?style=flat-square&labelColor=091935)](.claude-plugin/plugin.json)
 [![CI](https://github.com/Nyquest-ai/nyquest-claude-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/Nyquest-ai/nyquest-claude-mcp/actions/workflows/ci.yml)
 [![Claude Code](https://img.shields.io/badge/Claude%20Code-plugin-2349ce?style=flat-square&labelColor=091935)](https://code.claude.com/docs/en/plugins)
 [![MCP](https://img.shields.io/badge/MCP-server-2349ce?style=flat-square&labelColor=091935)](https://modelcontextprotocol.io)
