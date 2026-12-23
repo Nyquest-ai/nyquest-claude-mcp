@@ -6,7 +6,7 @@
   "homepage": "https://github.com/Nyquest-ai/nyquest-claude-mcp#readme",
   "repository": "https://github.com/Nyquest-ai/nyquest-claude-mcp",
   "license": "MIT",
-  "icon": "./assets/logo.png",
+  "icon": "./assets/brand/nyquest-icon.png",
   "documentationUrl": "https://github.com/Nyquest-ai/nyquest-claude-mcp#readme",
   "privacyPolicyUrl": "https://nyquest.ai/privacy",
   "termsOfServiceUrl": "https://nyquest.ai/terms",
